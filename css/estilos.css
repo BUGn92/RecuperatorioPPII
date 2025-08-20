@@ -1,0 +1,286 @@
+/* Reset y base */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f8f9fa;
+  color: #2e7d32;
+  line-height: 1.6;
+}
+
+main {
+  width: 100%;
+  max-width: 1200px;
+  margin: auto;
+  padding: 1rem;
+  color: #2e7d32;
+}
+
+.card {
+   background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(44, 62, 80, 0.1);
+  padding: 1rem;
+  margin-bottom: 1rem;
+  border: none;
+  height: 320px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* Header y Navbar */
+header {
+  margin-bottom: 1rem;
+  background-color: #e4e4e4 !important;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding: 1rem 0.5rem 1rem 20px;
+}
+
+header nav ul {
+  display: flex;
+  gap: 2rem;
+  list-style: none;
+  padding-left: 0;
+  margin-bottom: 0;
+  
+}
+
+header nav ul li {
+  display: inline-block;
+  color:#2e7d32;
+}
+
+.navbar,
+.bg-body-tertiary {
+  background: #2e7d32 !important;
+}
+
+.navbar-brand,
+.nav-link {
+  color: #2e7d32 !important;
+  font-weight: bold;
+}
+
+.nav-link.active,
+.nav-link:hover,
+.navbar-brand:hover {
+  color: #2e7d32 !important;
+}
+
+/* Main content */
+main {
+  max-width: 1100px;
+  margin: 2rem auto;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(44, 62, 80, 0.08);
+  padding: 2rem 2rem;
+}
+
+h1, h2, h3 {
+  color: #2e7d32;
+  margin-bottom: 1rem;
+}
+
+section, aside {
+  margin-bottom: 2rem;
+}
+
+figure img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.card {
+  margin-bottom: 1.5rem;
+  border: none;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(44, 62, 80, 0.08);
+}
+
+figcaption {
+  margin-top: 0.5rem;
+  font-size: 0.95em;
+  color: #2e7d32;
+}
+
+/* Formularios */
+form label {
+  color: #2e7d32;
+  font-weight: 500;
+}
+
+.btn-primary,
+button[type="submit"] {
+  background: #388e3c !important;
+  border: none !important;
+  color: #fff !important;
+}
+
+.btn-primary:hover,
+button[type="submit"]:hover {
+  background: #1b5e20 !important;
+}
+
+/* Footer */
+footer {
+  background: #2e7d32;
+  color: #fff;
+  text-align: center;
+  padding: 1.5rem 0 1rem 0;
+  margin-top: 2rem;
+}
+
+footer a {
+  color: #fff;
+  text-decoration: underline;
+}
+
+footer svg {
+  vertical-align: middle;
+  margin: 0 0.5rem;
+}
+
+/* Video y audio */
+.video-carrusel {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  margin: 2rem 0;
+  flex-wrap: wrap;
+}
+
+.video-carrusel video {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 8px;
+}
+
+.video-carrusel button {
+  background: #388e3c;
+  color: #fff;
+  border: none;
+  font-size: 2rem;
+  padding: 0.5rem 1rem;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.tabla-servicios {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 2rem 0;
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(44, 62, 80, 0.08);
+}
+
+.tabla-servicios th, .tabla-servicios td {
+  padding: 1rem;
+  text-align: left;
+}
+
+.tabla-servicios thead {
+  background: #2e7d32;
+  color: #fff;
+}
+
+.tabla-servicios tbody tr:nth-child(even) {
+  background: #f3f3f3;
+}
+
+.tabla-servicios tbody tr:hover {
+  background: #c8e6c9;
+  transition: background 0.2s;
+}
+
+.video-carrusel button:hover {
+  background: #1b5e20;
+}
+
+audio {
+  width: 100%;
+  max-width: 400px;
+  margin: 1rem 0;
+  display: block;
+}
+
+/* Responsive */
+@media (max-width: 991px) {
+  main {
+    padding: 1rem 0.5rem;
+  }
+}
+
+@media (max-width: 767px) {
+  main {
+    margin: 1rem 0.5rem;
+    padding: 1rem 0.5rem;
+  }
+  .video-carrusel {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+  iframe {
+    height: 200px;
+    width: 100% !important;
+  }
+}
+
+@media (max-width: 480px) {
+  h1 {
+    font-size: 1.5rem;
+  }
+  h2, h3 {
+    font-size: 1.1rem;
+  }
+  main {
+    padding: 0.5rem 0.2rem;
+  }
+  .video-carrusel video,
+  audio {
+    max-width: 100%;
+  }
+}
+
+/* Contenedor de cards en fila */
+.cards-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  justify-content: center;
+}
+
+
+.cards-row .card {
+  flex: 1 1 100px;
+  max-width: 320px;
+}
+
+@media (max-width: 900px) {
+  .cards-row {
+    flex-direction: column;
+    align-items: center;
+  }
+  .cards-row .card {
+    max-width: 100%;
+    width: 100%;
+  }
+}
+
+@media (max-width: 600px) {
+  .tabla-servicios th, .tabla-servicios td {
+    padding: 0.5rem;
+    font-size: 0.95rem;
+  }
+}
